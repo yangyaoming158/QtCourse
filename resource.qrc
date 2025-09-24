@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>arrow-down-box-fill.svg</file>
+        <file>file-add-line.svg</file>
+        <file>bold.svg</file>
+        <file>clipboard-line.svg</file>
+        <file>delete-bin-2-line.svg</file>
+        <file>file-copy-line.svg</file>
+        <file>folder-open-line.svg</file>
+        <file>information-2-line.svg</file>
+        <file>italic.svg</file>
+        <file>scissors-line.svg</file>
+        <file>underline.svg</file>
+    </qresource>
+</RCC>
