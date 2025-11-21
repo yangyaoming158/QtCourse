@@ -1,0 +1,24 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/bold.svg</file>
+        <file>image/clipboard-line.svg</file>
+        <file>image/delete-bin-2-line.svg</file>
+        <file>image/file-add-line.svg</file>
+        <file>image/file-copy-line.svg</file>
+        <file>image/folder-open-line.svg</file>
+        <file>image/information-2-line.svg</file>
+        <file>image/italic.svg</file>
+        <file>image/scissors-line.svg</file>
+        <file>image/underline.svg</file>
+        <file>image/save-3-line.svg</file>
+        <file>image/arrow-go-back-line.svg</file>
+        <file>image/arrow-go-forward-line.svg</file>
+        <file>image/file-edit-line.svg</file>
+        <file>image/list-view.svg</file>
+        <file>image/text-wrap.svg</file>
+        <file>image/tools-fill.svg</file>
+        <file>image/file-search-line.svg</file>
+        <file>image/find-replace-line.svg</file>
+        <file>image/font-size.svg</file>
+    </qresource>
+</RCC>
